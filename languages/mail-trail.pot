@@ -1,0 +1,282 @@
+# SOME DESCRIPTIVE TITLE.
+# This file is put in the public domain.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Mail Trail 1.0.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-08 10:56+0100\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=INTEGER; plural=EXPRESSION;\n"
+
+#: includes/class-mail-trail-admin.php:43
+#: includes/class-mail-trail-admin.php:44
+#: includes/class-mail-trail-admin.php:86
+msgid "Email Log"
+msgstr ""
+
+#: includes/class-mail-trail-admin.php:54
+msgid "Open log"
+msgstr ""
+
+#: includes/class-mail-trail-admin.php:64
+msgid "Sent"
+msgstr ""
+
+#: includes/class-mail-trail-admin.php:65
+msgid "Failed"
+msgstr ""
+
+#: includes/class-mail-trail-admin.php:66
+msgid "Unknown"
+msgstr ""
+
+#: includes/class-mail-trail-admin.php:84
+msgid "You are not allowed to view the email log."
+msgstr ""
+
+#: includes/class-mail-trail-admin.php:101
+msgid "The email was sent again (without attachments)."
+msgstr ""
+
+#: includes/class-mail-trail-admin.php:102
+msgid "Sending again failed – see the newest entry for the error."
+msgstr ""
+
+#: includes/class-mail-trail-admin.php:103
+msgid "Entry deleted."
+msgstr ""
+
+#: includes/class-mail-trail-admin.php:104
+msgid "All entries were deleted."
+msgstr ""
+
+#: includes/class-mail-trail-admin.php:105
+msgid "Settings saved."
+msgstr ""
+
+#: includes/class-mail-trail-admin.php:106
+msgid "The log of WP Mail SMTP was imported."
+msgstr ""
+
+#: includes/class-mail-trail-admin.php:107
+msgid "Not everything was imported yet – please start the import again."
+msgstr ""
+
+#: includes/class-mail-trail-admin.php:148
+msgid "Filter by status"
+msgstr ""
+
+#: includes/class-mail-trail-admin.php:149
+msgid "All statuses"
+msgstr ""
+
+#: includes/class-mail-trail-admin.php:154
+msgid "Search recipient or subject"
+msgstr ""
+
+#: includes/class-mail-trail-admin.php:155
+msgid "Recipient or subject"
+msgstr ""
+
+#: includes/class-mail-trail-admin.php:156
+msgid "Filter"
+msgstr ""
+
+#. translators: %s: number of log entries
+#: includes/class-mail-trail-admin.php:160
+#, php-format
+msgid "%s entry"
+msgid_plural "%s entries"
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/class-mail-trail-admin.php:166
+#: includes/class-mail-trail-admin.php:281
+#: includes/class-mail-trail-privacy.php:76
+msgid "Date"
+msgstr ""
+
+#: includes/class-mail-trail-admin.php:167
+#: includes/class-mail-trail-admin.php:282
+#: includes/class-mail-trail-privacy.php:88
+msgid "Status"
+msgstr ""
+
+#: includes/class-mail-trail-admin.php:168
+#: includes/class-mail-trail-admin.php:290
+#: includes/class-mail-trail-privacy.php:80
+msgid "Recipient"
+msgstr ""
+
+#: includes/class-mail-trail-admin.php:169
+#: includes/class-mail-trail-admin.php:291
+#: includes/class-mail-trail-privacy.php:84
+msgid "Subject"
+msgstr ""
+
+#: includes/class-mail-trail-admin.php:170
+#: includes/class-mail-trail-admin.php:296
+msgid "Triggered by"
+msgstr ""
+
+#: includes/class-mail-trail-admin.php:173
+msgid "No emails found."
+msgstr ""
+
+#: includes/class-mail-trail-admin.php:185
+msgid "(no subject)"
+msgstr ""
+
+#. translators: %s: number of emails
+#: includes/class-mail-trail-admin.php:225
+#, php-format
+msgid "WP Mail SMTP has %s older email in its own log."
+msgid_plural "WP Mail SMTP has %s older emails in its own log."
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/class-mail-trail-admin.php:229
+msgid ""
+"You can copy them into this log, so the history stays complete when you "
+"remove WP Mail SMTP Pro."
+msgstr ""
+
+#. translators: %s: number of days
+#: includes/class-mail-trail-admin.php:234
+#, php-format
+msgid ""
+"Note: entries older than %s day are deleted automatically – set the "
+"retention period to 0 first if you want to keep them."
+msgid_plural ""
+"Note: entries older than %s days are deleted automatically – set the "
+"retention period to 0 first if you want to keep them."
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/class-mail-trail-admin.php:242
+msgid "Import old log"
+msgstr ""
+
+#: includes/class-mail-trail-admin.php:253
+msgid "Settings"
+msgstr ""
+
+#: includes/class-mail-trail-admin.php:257
+msgid "Delete entries after this many days"
+msgstr ""
+
+#: includes/class-mail-trail-admin.php:259
+msgid "(0 = keep forever)"
+msgstr ""
+
+#: includes/class-mail-trail-admin.php:260
+msgid "Store the content of the emails"
+msgstr ""
+
+#: includes/class-mail-trail-admin.php:261
+msgid ""
+"Without content you still see recipient, subject and status, but emails "
+"cannot be read or sent again."
+msgstr ""
+
+#: includes/class-mail-trail-admin.php:262
+msgid "Save settings"
+msgstr ""
+
+#: includes/class-mail-trail-admin.php:265
+msgid "Really delete all entries of the email log? This cannot be undone."
+msgstr ""
+
+#: includes/class-mail-trail-admin.php:268
+msgid "Delete all entries"
+msgstr ""
+
+#: includes/class-mail-trail-admin.php:275
+msgid "Back to the list"
+msgstr ""
+
+#: includes/class-mail-trail-admin.php:277
+msgid "Entry not found."
+msgstr ""
+
+#: includes/class-mail-trail-admin.php:284
+msgid ""
+"WordPress reported neither success nor failure for this email. This happens "
+"when another plugin takes over the sending completely, or when the request "
+"was aborted."
+msgstr ""
+
+#: includes/class-mail-trail-admin.php:288
+msgid "Error"
+msgstr ""
+
+#: includes/class-mail-trail-admin.php:293
+msgid "Attachments"
+msgstr ""
+
+#: includes/class-mail-trail-admin.php:293
+msgid "(file names only – the files themselves are not stored)"
+msgstr ""
+
+#: includes/class-mail-trail-admin.php:299
+msgid "Headers"
+msgstr ""
+
+#: includes/class-mail-trail-admin.php:303
+msgid "Content"
+msgstr ""
+
+#: includes/class-mail-trail-admin.php:306
+msgid "No content stored."
+msgstr ""
+
+#: includes/class-mail-trail-admin.php:309
+msgid "Content of the email"
+msgstr ""
+
+#: includes/class-mail-trail-admin.php:317
+msgid "Really send this email to the recipients again?"
+msgstr ""
+
+#: includes/class-mail-trail-admin.php:320
+msgid "Send again (without attachments)"
+msgstr ""
+
+#: includes/class-mail-trail-admin.php:323
+msgid "Really delete this entry?"
+msgstr ""
+
+#: includes/class-mail-trail-admin.php:326
+msgid "Delete entry"
+msgstr ""
+
+#: includes/class-mail-trail-admin.php:334
+msgid "You are not allowed to do this."
+msgstr ""
+
+#: includes/class-mail-trail-privacy.php:24
+#: includes/class-mail-trail-privacy.php:32
+msgid "Email log (Mail Trail)"
+msgstr ""
+
+#: includes/class-mail-trail-privacy.php:42
+msgid ""
+"This site keeps a log of the emails it sends (recipient address, subject, "
+"date, delivery status and, if enabled, the content). The log is used to "
+"check whether an email was sent and to find the cause of delivery problems. "
+"Entries are deleted automatically after the retention period set by the site "
+"owner."
+msgstr ""
+
+#: includes/class-mail-trail-privacy.php:72
+msgid "Emails sent to you"
+msgstr ""
